@@ -47,7 +47,7 @@ body{margin:0;background:#0d1830;color:var(--ink);font:15px/1.6 'IBM Plex Sans A
 .grow{flex:1}
 .mute{color:var(--mute);font-size:13px}
 .ring{--p:92;width:58px;height:58px;border-radius:50%;background:conic-gradient(var(--blue) calc(var(--p)*1%),var(--soft) 0);display:grid;place-items:center;flex:none}
-.ring span{width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:700;font-size:14px;color:var(--navy)}
+.ring small{display:none}.rw{display:flex;flex-direction:column;align-items:center;gap:2px;flex:none}.rw em{font-style:normal;font-size:11px;color:var(--blue);font-weight:700}.ring span{width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:700;font-size:14px;color:var(--navy)}
 .bar{height:8px;background:var(--soft);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);border-radius:9px}
 .logo{width:100%;border-radius:20px}
 .hero{background:var(--navy);color:#fff;padding:26px 22px 30px;border-radius:0 0 32px 32px}
@@ -115,17 +115,17 @@ body{margin:0;background:#0d1830;color:var(--ink);font:15px/1.6 'IBM Plex Sans A
 <div class="body">
 <input class="inp" placeholder="ابحثي عن فرصة أو جهة تدريبية">
 <div class="chips" style="margin:10px 0 14px"><span class="chip on">الأعلى مطابقة</span><span class="chip">الطائف</span><span class="chip">تتطلب مهمة</span></div>
-<div class="mute" style="margin-bottom:8px">رُتبت الفرص حسب تخصصك ومهاراتك ومدينتك وموعد بدئك</div>
+<div class="card" style="background:var(--soft);border-color:#cfe2f7;padding:10px 12px;font-size:13px"><b style="color:var(--navy)">ما معنى النسبة؟</b> هي مدى توافق الفرصة مع ملفك من ١٠٠٪، محسوبة من تخصصك ومهاراتك ومدينتك وموعد بدئك. كلما ارتفعت كانت الفرصة أنسب لك.</div>
 <div class="card" tabindex="0" data-go="detail" style="cursor:pointer;border-color:var(--blue)">
-<div class="row"><div class="ring" style="--p:92"><span>٩٢٪</span></div><div class="grow"><b>متدربة تطوير واجهات ويب</b><div class="mute">شركة نُقطة للحلول الرقمية – الطائف</div></div></div>
+<div class="row"><div class="rw"><div class="ring" style="--p:92"><span>٩٢٪</span></div><em>مطابقة</em></div><div class="grow"><b>متدربة تطوير واجهات ويب</b><div class="mute">شركة نُقطة للحلول الرقمية – الطائف</div></div></div>
 <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap"><span class="tag">١٦ أسبوعاً</span><span class="tag warn">مهمة عملية · ٩٠ دقيقة</span></div>
 </div>
 <div class="card" tabindex="0" data-go="detail" style="cursor:pointer">
-<div class="row"><div class="ring" style="--p:78"><span>٧٨٪</span></div><div class="grow"><b>دعم تطوير أنظمة داخلية</b><div class="mute">مستشفى الملك فيصل – الطائف</div></div></div>
+<div class="row"><div class="rw"><div class="ring" style="--p:78"><span>٧٨٪</span></div><em>مطابقة</em></div><div class="grow"><b>دعم تطوير أنظمة داخلية</b><div class="mute">مستشفى الملك فيصل – الطائف</div></div></div>
 <div style="margin-top:10px"><span class="tag">١٢ أسبوعاً</span></div>
 </div>
 <div class="card" tabindex="0" data-go="detail" style="cursor:pointer">
-<div class="row"><div class="ring" style="--p:64"><span>٦٤٪</span></div><div class="grow"><b>مساعدة مطوّر تطبيقات</b><div class="mute">جهة تقنية – جدة</div></div></div>
+<div class="row"><div class="rw"><div class="ring" style="--p:64"><span>٦٤٪</span></div><em>مطابقة</em></div><div class="grow"><b>مساعدة مطوّر تطبيقات</b><div class="mute">جهة تقنية – جدة</div></div></div>
 <div style="margin-top:10px"><span class="tag">١٦ أسبوعاً</span></div>
 </div>
 <p class="mute" style="font-size:12px">الجهات والأرقام أمثلة توضيحية للنموذج.</p>
@@ -138,7 +138,7 @@ body{margin:0;background:#0d1830;color:var(--ink);font:15px/1.6 'IBM Plex Sans A
 <div class="top"><button class="ib" data-go="opps" aria-label="رجوع">→</button><h2>تفاصيل الفرصة</h2><span style="width:38px"></span></div>
 <div class="body">
 <div class="card hl"><b style="font-size:17px">متدربة تطوير واجهات ويب</b><div class="mute">شركة نُقطة للحلول الرقمية · الطائف · حضوري</div>
-<div class="row" style="margin-top:12px"><div class="ring" style="--p:92"><span>٩٢٪</span></div><div>نسبة مطابقتك لهذه الفرصة<br><span class="mute">محسوبة من ٤ معايير لا من عامل واحد</span></div></div></div>
+<div class="row" style="margin-top:12px"><div class="ring" style="--p:92"><span>٩٢٪</span></div><div>نسبة مطابقتك لهذه الفرصة <span class="tag ok" style="font-size:11px">توافق عالٍ</span><br><span class="mute">محسوبة من ٤ معايير لا من عامل واحد</span></div></div><div style="margin-top:12px;background:#ffffff14;border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.7">٩٢٪ تعني أنك حصلتِ على ٩٢ نقطة من ١٠٠: الفرصة تناسب تخصصك ومدينتك تماماً، وينقصك جزء بسيط من المهارات وموعد البدء. التفاصيل بالأسفل ↓</div></div>
 <div class="card"><b>لماذا تناسبك هذه الفرصة؟</b>
 <div class="lbl" style="display:flex;justify-content:space-between"><span>التخصص (٤٠٪)</span><b>٤٠ / ٤٠</b></div><div class="bar"><i style="width:100%"></i></div>
 <div class="lbl" style="display:flex;justify-content:space-between"><span>المهارات (٣٠٪)</span><b>٢٤ / ٣٠</b></div><div class="bar"><i style="width:80%"></i></div>
